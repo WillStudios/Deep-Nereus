@@ -1,0 +1,11 @@
+newmtl corpo
+Kd 0.30 0.22 0.45
+newmtl boca
+Kd 0.08 0.03 0.05
+newmtl olho
+Kd 0.05 0.05 0.08
+newmtl branco
+Kd 1 1 1
+Ke 0.8 0.8 0.8
+newmtl dente
+Kd 0.95 0.92 0.80

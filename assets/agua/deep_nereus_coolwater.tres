@@ -1,0 +1,46 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://shaders/EA_CoolWater.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://Textures/EA_Water_Normal.tres" id="2_nmap"]
+[ext_resource type="Texture2D" path="res://Textures/EA_Foam_Voronoi.tres" id="3_foam"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_shader")
+shader_parameter/shallow_color = Color(0.11, 0.28, 0.29, 0.72)
+shader_parameter/deep_color = Color(0.015, 0.055, 0.085, 0.94)
+shader_parameter/water_depth = 18.0
+shader_parameter/color_bands = 8
+shader_parameter/shore_glow_color = Color(0.28, 0.48, 0.48, 1)
+shader_parameter/shore_glow_width = 0.12
+shader_parameter/specular_color = Color(0.88, 0.95, 0.94, 1)
+shader_parameter/specular_size = 30.0
+shader_parameter/specular_softness = 0.45
+shader_parameter/specular_hardness = 0.0
+shader_parameter/specular_intensity = 0.65
+shader_parameter/fresnel_power = 2.2
+shader_parameter/refraction_strength = 0.045
+shader_parameter/foam_style = 4
+shader_parameter/foam_color = Color(0.86, 0.92, 0.92, 1)
+shader_parameter/foam_texture = ExtResource("3_foam")
+shader_parameter/foam_tiling = 0.03
+shader_parameter/foam_cutoff = 0.55
+shader_parameter/foam_depth = 1.1
+shader_parameter/foam_speed = 0.35
+shader_parameter/foam_edge_break = 0.78
+shader_parameter/shore_edge_break = 0.35
+shader_parameter/foam_hardness = 0.35
+shader_parameter/foam_overlay = 0.35
+shader_parameter/caustics_tint = Color(0.62, 0.88, 0.86, 1)
+shader_parameter/caustics_strength = 0.34
+shader_parameter/caustics_scale = 0.045
+shader_parameter/caustics_speed = 0.55
+shader_parameter/chromatic_aberration = false
+shader_parameter/sparkle_boost = 0.35
+shader_parameter/sparkle_density = 0.45
+shader_parameter/sparkle_size = 0.22
+shader_parameter/normal_map = ExtResource("2_nmap")
+shader_parameter/normal_tiling = 0.07
+shader_parameter/normal_strength = 1.0
+shader_parameter/wave_speed = 0.12
+shader_parameter/wave_height = 0.42

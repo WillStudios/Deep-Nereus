@@ -1,0 +1,1 @@
+Leia CLAUDE_CONTEXTO.md. Melhore autonomamente o protótipo Deep:Nereus: priorize exploração, biomas/algas, progressão, animações e desempenho. Preserve o estilo e a jogabilidade. Use assets CC0 se úteis, registre créditos e rode os testes. Leia apenas arquivos relevantes; evite malhas e cenas enormes completas. Faça as alterações e resuma brevemente o resultado.

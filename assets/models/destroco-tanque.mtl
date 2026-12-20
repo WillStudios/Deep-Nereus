@@ -1,0 +1,35 @@
+newmtl corpo
+Kd 0.20 0.65 0.70
+newmtl barriga
+Kd 0.95 0.90 0.75
+newmtl escuro
+Kd 0.15 0.16 0.17
+newmtl olho
+Kd 0.05 0.05 0.05
+newmtl rosa
+Kd 0.75 0.25 0.55
+Ke 0.8 0.2 0.6
+newmtl ciano
+Kd 0.45 0.75 0.78
+Ke 0.2 0.6 0.65
+d 0.65
+newmtl ferro
+Kd 0.42 0.36 0.32
+newmtl cobre
+Kd 0.62 0.34 0.18
+newmtl ouro
+Kd 0.72 0.55 0.22
+newmtl rocha
+Kd 0.35 0.40 0.50
+newmtl casco
+Kd 0.85 0.80 0.70
+newmtl ferrugem
+Kd 0.45 0.26 0.16
+newmtl traje
+Kd 0.95 0.75 0.25
+newmtl laranja
+Kd 0.95 0.45 0.15
+newmtl verde
+Kd 0.25 0.75 0.40
+newmtl coral
+Kd 0.95 0.45 0.55

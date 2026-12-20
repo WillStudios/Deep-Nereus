@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ufxn2ayovqnk"
+path="res://.godot/imported/deep-capsula-interior.obj-46b75c3d3d06aa3c8070297dd4e10e0f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/deep-capsula-interior.obj-46b75c3d3d06aa3c8070297dd4e10e0f.mesh"]
+
+source_file="res://assets/models/capsule/deep-capsula-interior.obj"
+dest_files=["res://.godot/imported/deep-capsula-interior.obj-46b75c3d3d06aa3c8070297dd4e10e0f.mesh", "res://.godot/imported/deep-capsula-interior.obj-46b75c3d3d06aa3c8070297dd4e10e0f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

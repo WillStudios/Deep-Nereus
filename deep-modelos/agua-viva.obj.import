@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://me1c8xsw6u0d"
+path="res://.godot/imported/agua-viva.obj-1e62b22560374b3f51b48529ff3f1735.mesh"
+
+[deps]
+
+files=["res://.godot/imported/agua-viva.obj-1e62b22560374b3f51b48529ff3f1735.mesh"]
+
+source_file="res://deep-modelos/agua-viva.obj"
+dest_files=["res://.godot/imported/agua-viva.obj-1e62b22560374b3f51b48529ff3f1735.mesh", "res://.godot/imported/agua-viva.obj-1e62b22560374b3f51b48529ff3f1735.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=12 format=3]
+
+[ext_resource type="Shader" path="res://assets/mapa/deep_terreno.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/mapa_splat.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/mapa_macro.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/areia_albedo.webp" id="4_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/areia_normal.webp" id="5_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/rocha_albedo.webp" id="6_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/rocha_normal.webp" id="7_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/lodo_albedo.webp" id="8_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/lodo_normal.webp" id="9_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/alga_albedo.webp" id="10_tex"]
+[ext_resource type="Texture2D" path="res://assets/mapa/texturas/alga_normal.webp" id="11_tex"]
+
+[resource]
+shader = ExtResource("1_shader")
+shader_parameter/splat_map = ExtResource("2_tex")
+shader_parameter/macro_map = ExtResource("3_tex")
+shader_parameter/sand_albedo = ExtResource("4_tex")
+shader_parameter/sand_normal = ExtResource("5_tex")
+shader_parameter/rock_albedo = ExtResource("6_tex")
+shader_parameter/rock_normal = ExtResource("7_tex")
+shader_parameter/silt_albedo = ExtResource("8_tex")
+shader_parameter/silt_normal = ExtResource("9_tex")
+shader_parameter/algae_albedo = ExtResource("10_tex")
+shader_parameter/algae_normal = ExtResource("11_tex")

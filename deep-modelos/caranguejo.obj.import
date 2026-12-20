@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://lqqlp7o70a2l"
+path="res://.godot/imported/caranguejo.obj-87673b6b599413ecb98ca741e185cb3c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/caranguejo.obj-87673b6b599413ecb98ca741e185cb3c.mesh"]
+
+source_file="res://deep-modelos/caranguejo.obj"
+dest_files=["res://.godot/imported/caranguejo.obj-87673b6b599413ecb98ca741e185cb3c.mesh", "res://.godot/imported/caranguejo.obj-87673b6b599413ecb98ca741e185cb3c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+newmtl piso
+Kd 0.55 0.58 0.60
+newmtl parede
+Kd 0.88 0.84 0.74
+newmtl console
+Kd 0.30 0.34 0.40
+newmtl tela
+Kd 0.40 0.90 0.95
+Ke 0.3 0.85 0.9
+newmtl fabricador
+Kd 0.95 0.55 0.20
+newmtl armario
+Kd 0.35 0.55 0.75
+newmtl cama
+Kd 0.45 0.65 0.85
+newmtl tanque
+Kd 0.90 0.75 0.25
+newmtl luz
+Kd 1 0.9 0.7
+Ke 1 0.85 0.55
+newmtl escada
+Kd 0.95 0.45 0.15

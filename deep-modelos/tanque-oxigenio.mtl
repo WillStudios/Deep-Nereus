@@ -1,0 +1,18 @@
+newmtl corpo
+Kd 0.20 0.65 0.70
+newmtl laranja
+Kd 0.95 0.45 0.15
+newmtl amarelo
+Kd 0.95 0.75 0.25
+newmtl escuro
+Kd 0.15 0.16 0.18
+newmtl luz
+Kd 1 0.95 0.75
+Ke 1 0.9 0.6
+newmtl ciano
+Kd 0.45 0.85 0.90
+Ke 0.25 0.75 0.85
+newmtl casco
+Kd 0.88 0.84 0.74
+newmtl vidro
+Kd 0.25 0.55 0.70

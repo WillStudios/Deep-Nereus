@@ -1,0 +1,45 @@
+newmtl parede
+Kd 0.87 0.84 0.77
+Ke 0 0 0.0
+Ns 45
+
+newmtl chao
+Kd 0.19 0.34 0.42
+Ke 0 0 0.0
+Ns 45
+
+newmtl faixa
+Kd 0.05 0.49 0.53
+Ke 0 0 0.0
+Ns 45
+
+newmtl metal
+Kd 0.14 0.25 0.31
+Ke 0 0 0.0
+Ns 45
+
+newmtl laranja
+Kd 1 0.48 0.35
+Ke 0.12 0.03 0.027
+Ns 45
+
+newmtl vidro
+Kd 0.22 0.89 0.78
+Ke 0.08 0.5 0.45
+Ns 45
+
+newmtl tela
+Kd 0.22 0.89 0.78
+Ke 0.12 0.65 0.5850000000000001
+Ns 45
+
+newmtl luz
+Kd 0.56 0.96 0.89
+Ke 0.3 0.8 0.7200000000000001
+Ns 45
+
+newmtl tanque
+Kd 0.05 0.49 0.53
+Ke 0 0 0.0
+Ns 45
+
